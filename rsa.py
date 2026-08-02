@@ -2,7 +2,7 @@
 """
 Implémentation pédagogique du chiffrement RSA.
 
-Projet tutoré — Université Paris 8 (L3 Mathématiques, UE Théorie de
+Projet tutoré — Université Paris 8 (L2 Mathématiques, UE Théorie de
 l'information) : "Les nombres premiers dans le chiffrement/déchiffrement RSA".
 
 Ce script illustre les étapes mathématiques du RSA :
