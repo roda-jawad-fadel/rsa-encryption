@@ -1,6 +1,6 @@
 # RSA
 
-C'était mon projet tutoré de L3 (maths, Paris 8), sur la théorie de
+C'était mon projet tutoré de L2 (maths, Paris 8), sur la théorie de
 l'information. Rapport complet dans `rapport_RSA.pdf` si vous voulez le
 détail des démonstrations, ici c'est juste le code.
 
